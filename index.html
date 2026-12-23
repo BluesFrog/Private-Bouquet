@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111522">
+  <meta name="description" content="Ein rotierendes, farbiges ASCII-Lilienbouquet als persoenliches Geschenk.">
+  <title>Ein kleines Bouqettt</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="flower.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #fff4f8;
+      --muted: #b7afc2;
+      --paper: #111522;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100svh;
+      margin: 0;
+      padding: max(24px, env(safe-area-inset-top)) 18px max(28px, env(safe-area-inset-bottom));
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 50% 20%, #28233c 0, transparent 43%),
+        radial-gradient(ellipse at 50% 85%, #152534 0, transparent 38%),
+        var(--paper);
+      color: var(--ink);
+      font-family: ui-rounded, "Avenir Next", Avenir, system-ui, sans-serif;
+    }
+
+    main {
+      width: min(100%, 470px);
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 9px;
+      color: #ff9acb;
+      font-size: .75rem;
+      font-weight: 750;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .eyebrow:empty { display: none; }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.15rem, 9vw, 3.2rem);
+      font-weight: 500;
+      letter-spacing: -.045em;
+    }
+
+    .intro {
+      margin: 12px auto 23px;
+      color: var(--muted);
+      font-size: .98rem;
+      line-height: 1.55;
+    }
+
+    .bouquet-card {
+      position: relative;
+      overflow: hidden;
+      padding: 21px 12px 19px;
+      border: 1px solid #474056;
+      border-radius: 25px;
+      background:
+        radial-gradient(ellipse at 50% 45%, #272238 0, #191d2c 60%, #171a28 100%);
+      box-shadow: 0 22px 65px #050710a6, inset 0 1px #ffffff12;
+    }
+
+    .bouquet-card::before,
+    .bouquet-card::after {
+      position: absolute;
+      color: #ff8fc7;
+      font-family: Georgia, serif;
+      font-size: 1.4rem;
+      content: "♥";
+      opacity: .76;
+      text-shadow: 0 0 12px #fb73b7a3;
+    }
+    .bouquet-card::before { top: 16px; left: 19px; }
+    .bouquet-card::after { right: 18px; bottom: 14px; font-size: 1rem; }
+
+    .bouquet-art {
+      margin: 0;
+      filter: drop-shadow(0 12px 12px #0607108c);
+    }
+
+    .bouquet-canvas {
+      display: block;
+      width: 100%;
+      height: clamp(280px, 78vw, 370px);
+    }
+
+    .bouquet-signature {
+      min-height: 1.35em;
+      margin: -2px 0 3px;
+      color: #eee8ff;
+      font: 700 .9rem/1.35 "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      text-shadow: 0 0 9px #fff;
+      background: linear-gradient(90deg, #ff74b7, #ffe68b, #70e7ae, #bd8cff, #ff74b7);
+      background-size: 200% 100%;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: signoff-shimmer 6s linear infinite;
+    }
+
+    .note {
+      margin: 19px auto 0;
+      padding: 16px 15px;
+      border-radius: 16px;
+      background: #252033;
+      border: 1px solid #44334a;
+      animation: appear .5s ease both;
+    }
+
+    .note[hidden] { display: none; }
+    .note h2 {
+      margin: 0 0 7px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+    }
+    .note p {
+      margin: 0;
+      color: #d8cbd7;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 21px;
+    }
+
+    button {
+      min-height: 48px;
+      padding: 0 19px;
+      border: 0;
+      border-radius: 999px;
+      font: inherit;
+      font-size: .92rem;
+      font-weight: 700;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:focus-visible {
+      outline: 3px solid #ff8ac5;
+      outline-offset: 3px;
+    }
+    .primary { background: linear-gradient(135deg, #f254a0, #a94bd0); color: white; box-shadow: 0 6px 20px #ed54a84a; }
+    button:active { transform: scale(.98); }
+
+    .status { min-height: 1.3em; margin: 12px 0 0; color: #81f0a8; font-size: .85rem; }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(7px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes signoff-shimmer {
+      to { background-position: 200% 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow" id="eyebrow"></p>
+    <h1 id="greeting">Ein kleines Bouqettt — forrr YOU</h1>
+    <p class="intro" id="intro">Handgepflückt  natürlich :b</p>
+
+    <section class="bouquet-card" aria-label="Farbiges, rotierendes 3D-ASCII-Lilienbouquet">
+      <div class="bouquet-art" role="img" aria-label="Ein realistisches, schattiertes ASCII-Lilienbouquet in Papier mit Schleife">
+        <canvas class="bouquet-canvas" id="bouquet-canvas" aria-hidden="true"></canvas>
+      </div>
+      <p class="bouquet-signature" id="bouquet-signature">Muahhhh ♥</p>
+    </section>
+
+    <section class="note" id="note" aria-live="polite" hidden>
+      <h2 id="note-title">Hey Noriiiii</h2>
+      <p id="note-message">Du meintest letztens das ist voll cool; ich hab mal ein wenig rumprobiert und hoffe es gefälllltttt dirrr... Hihiiiii</p>
+    </section>
+
+    <div class="actions">
+      <button class="primary" id="open-button" type="button">Eine kleine Nachricht (Mich drücken bitti)</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="bouquet.js" defer></script>
+</body>
+</html>
