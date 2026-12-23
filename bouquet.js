@@ -29,7 +29,7 @@
 
   const DEFAULT_TEXT = {
     topLine: "",
-    mainTitle: "Ein kleines Bouqettt",
+    mainTitle: "Ein kleines Bouquet",
     subtitle: "Handgepflückt  natürlich :b",
     noteTitle: "Hey Noriiiii",
     openButton: "Eine kleine Nachricht (Mich drücken bitti)",
