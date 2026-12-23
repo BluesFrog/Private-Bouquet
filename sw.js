@@ -1,4 +1,4 @@
-const CACHE_NAME = "little-bouquet-v4";
+const CACHE_NAME = "little-bouquet-v5";
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
