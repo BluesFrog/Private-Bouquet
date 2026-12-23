@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="night" cx="50%" cy="35%">
+      <stop offset="0" stop-color="#29233d"/>
+      <stop offset="1" stop-color="#111522"/>
+    </radialGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe4f2"/>
+      <stop offset=".42" stop-color="#ff79bd"/>
+      <stop offset="1" stop-color="#a541a2"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0bd"/>
+      <stop offset=".45" stop-color="#ff9a76"/>
+      <stop offset="1" stop-color="#d34879"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8dfff"/>
+      <stop offset=".48" stop-color="#ba7bff"/>
+      <stop offset="1" stop-color="#6548b6"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#79489a"/>
+      <stop offset=".5" stop-color="#e994cf"/>
+      <stop offset="1" stop-color="#69408e"/>
+    </linearGradient>
+    <path id="petal" d="M0 5C-21-9-24-54 0-88 24-54 21-9 0 5Z"/>
+    <g id="lily">
+      <g fill="url(#pink)" stroke="#ffd3e9" stroke-opacity=".62" stroke-width="2">
+        <use href="#petal" transform="rotate(0)"/>
+        <use href="#petal" transform="rotate(60)"/>
+        <use href="#petal" transform="rotate(120)"/>
+        <use href="#petal" transform="rotate(180)"/>
+        <use href="#petal" transform="rotate(240)"/>
+        <use href="#petal" transform="rotate(300)"/>
+      </g>
+      <circle r="14" fill="#ffdb7a"/>
+      <path d="M-5 0-19 25M0 2 0 31M5 0 20 24" fill="none" stroke="#fff0a5" stroke-linecap="round" stroke-width="3"/>
+      <circle cx="-19" cy="25" r="4" fill="#ffb24e"/>
+      <circle cy="31" r="4" fill="#ffb24e"/>
+      <circle cx="20" cy="24" r="4" fill="#ffb24e"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#night)"/>
+  <circle cx="256" cy="231" r="188" fill="#f35da3" opacity=".055"/>
+  <g fill="none" stroke="#72e6a1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 315c-20 62-29 91-25 135M255 310c17 59 22 88 23 140M249 324c-60 39-92 60-119 99m179-100c55 32 86 55 113 88" stroke-width="11"/>
+    <path d="M209 381c-38-25-67-26-96-18 17 27 42 39 83 39m117-24c37-26 67-28 97-19-16 29-43 41-83 42m-158 3c-33 10-53 26-67 50 31 4 56-8 80-34m148-9c31 9 52 25 68 48-31 6-57-5-81-30" fill="#42a977" stroke-width="5"/>
+  </g>
+  <g transform="translate(256 171) scale(1.05)">
+    <use href="#lily"/>
+  </g>
+  <g transform="translate(150 237) scale(.72)">
+    <g fill="url(#coral)" stroke="#ffd7b1" stroke-opacity=".7" stroke-width="2">
+      <use href="#petal" transform="rotate(0)"/>
+      <use href="#petal" transform="rotate(60)"/>
+      <use href="#petal" transform="rotate(120)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(240)"/>
+      <use href="#petal" transform="rotate(300)"/>
+    </g>
+    <circle r="13" fill="#ffe17c"/>
+    <path d="M-4 0-18 23M2 1 4 29M6 0 21 21" fill="none" stroke="#fff0a5" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="-18" cy="23" r="5" fill="#ffad4d"/>
+    <circle cx="4" cy="29" r="5" fill="#ffad4d"/>
+    <circle cx="21" cy="21" r="5" fill="#ffad4d"/>
+  </g>
+  <g transform="translate(362 237) scale(.72)">
+    <g fill="url(#violet)" stroke="#ead5ff" stroke-opacity=".7" stroke-width="2">
+      <use href="#petal" transform="rotate(0)"/>
+      <use href="#petal" transform="rotate(60)"/>
+      <use href="#petal" transform="rotate(120)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(240)"/>
+      <use href="#petal" transform="rotate(300)"/>
+    </g>
+    <circle r="13" fill="#ffe17c"/>
+    <path d="M-4 0-18 23M2 1 4 29M6 0 21 21" fill="none" stroke="#fff0a5" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="-18" cy="23" r="5" fill="#ffad4d"/>
+    <circle cx="4" cy="29" r="5" fill="#ffad4d"/>
+    <circle cx="21" cy="21" r="5" fill="#ffad4d"/>
+  </g>
+  <path d="M113 393h286l-47 75H160z" fill="url(#paper)" stroke="#f8b5e0" stroke-opacity=".7" stroke-width="5"/>
+  <path d="m153 407 105 53 101-53" fill="none" stroke="#ffd3ed" stroke-opacity=".62" stroke-width="8"/>
+  <path d="M249 456h20l-8 39h-11z" fill="#6fe0a2"/>
+</svg>

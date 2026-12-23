@@ -1,0 +1,23 @@
+{
+  "name": "Ein kleines Bouqettt",
+  "short_name": "Bouqettt",
+  "description": "Ein rotierendes, farbiges ASCII-Lilienbouquet als persoenliches Geschenk.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111522",
+  "theme_color": "#111522",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "flower.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
